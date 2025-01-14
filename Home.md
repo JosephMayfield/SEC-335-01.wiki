@@ -1,4 +1,4 @@
 ## Welcome to my tech journal for SEC-335-01: Ethical Hacking & Penetration Testing - Spring 2025
 
-# Week 1 
+## Week 1 
 [Activity 1.1 - Ethical Hacking Discussion Activity](https://github.com/JosephMayfield/SEC-335-01/wiki/Activity-1.1-%E2%80%90-Ethical-Hacking-Discussion-Activity)

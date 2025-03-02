@@ -6,4 +6,4 @@
 [ Reconnaissance & Tool Usage](https://github.com/JosephMayfield/SEC-335-01/wiki/Passive-Reconnaissance-&-Tool-Usage)
 
 ## Week 2
-[Assignment 2.1 - Port Scanning 1](https://github.com/JosephMayfield/SEC-335-01/wiki/_new?wiki%5Bname%5D=_Sidebar#assignment-21---port-scanning-1-ethack)
+[Assignment 2.1 - Port Scanning 1](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-2.1-%E2%80%90-Port-Scanning-1-(ETHACK))

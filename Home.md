@@ -7,3 +7,5 @@
 
 ## Week 2
 [Assignment 2.1 - Port Scanning 1](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-2.1-%E2%80%90-Port-Scanning-1-(ETHACK))
+
+[Activity 2.1 - Host Discovery](https://github.com/JosephMayfield/SEC-335-01/wiki/Activity-2.1-%E2%80%90-Host-Discovery)

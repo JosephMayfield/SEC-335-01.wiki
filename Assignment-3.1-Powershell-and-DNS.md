@@ -55,3 +55,6 @@ So basically — it’s a tool to find out what devices are on a network and wha
 ![image](https://github.com/user-attachments/assets/88fc6fa4-3e37-4f48-900d-c4a71f6f539f)
 
 Deliverable 2. Provide a screenshot similar to the one below that shows your directory structure and the source code of your powershell dns resolver. Alternatively, you can provide a link to your one liner in your github documentation.
+
+![image](https://github.com/user-attachments/assets/d0cb4249-f352-4cbc-8fd3-8c67b650fa36)
+

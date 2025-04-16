@@ -13,3 +13,5 @@
 ## Week 3
 
 [Assignment 3.1 Powershell and DNS](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-3.1-Powershell-and-DNS)
+
+[Assignment 3.2 - DNS uses TCP and UDP](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-3.2-%E2%80%90-DNS-uses-TCP-and-UDP)

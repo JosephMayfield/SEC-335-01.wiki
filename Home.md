@@ -17,9 +17,9 @@
 [Assignment 3.2 - DNS uses TCP and UDP](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-3.2-%E2%80%90-DNS-uses-TCP-and-UDP)
 
 
-
 ## Week 5
 
+[Lab 5.1: Password-Guessing](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-5.1:-Password%E2%80%90Guessing)
 
 ## Week 7
 

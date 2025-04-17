@@ -23,6 +23,8 @@
 
 ## Week 6 
 
+[Activity 6.0 Pre-Lab Password Cracking](https://github.com/JosephMayfield/SEC-335-01/wiki/Activity-6.0-Pre%E2%80%90Lab-Password-Cracking)
+
 ## Week 7
 
 [Lab 7.1 - Exploiting Pippin](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-7.1-%E2%80%90-Exploiting-Pippin)

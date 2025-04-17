@@ -136,6 +136,12 @@ Going back to the main directory, I catted the pippin_hash.txtfile to see what h
 
 ![image](https://github.com/user-attachments/assets/6a158f31-6113-48f5-8994-2bca15f4cbd2)
 
+# Cracking The Hash!
+
+sha512:30000:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg==
+
+
+
 
 
 

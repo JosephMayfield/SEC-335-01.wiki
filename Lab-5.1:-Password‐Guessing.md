@@ -47,8 +47,6 @@ Deliverable 3. Let's see if we can get a little more information on your website
 
 ![image](https://github.com/user-attachments/assets/c533a4e6-0e82-4db8-ae8e-a98f40ea5324)
 
-Sure! Here's a simpler version:
-
 ## Deliverable 8: I had a hard time with Deliverable 5. My wordlists kept giving really big results, and I didn’t know how to make them smaller at first, but I eventually figured it out. SSH also wouldn’t work on my system, and I’m not sure what the issue is.
 
 

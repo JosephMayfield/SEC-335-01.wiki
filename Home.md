@@ -21,6 +21,8 @@
 
 [Lab 5.1: Password-Guessing](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-5.1:-Password%E2%80%90Guessing)
 
+## Week 6 
+
 ## Week 7
 
 [Lab 7.1 - Exploiting Pippin](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-7.1-%E2%80%90-Exploiting-Pippin)

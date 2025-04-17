@@ -39,7 +39,27 @@ Deliverable 3. Let's see if we can get a little more information on your website
 
 ![image](https://github.com/user-attachments/assets/c79da0a4-d41c-40e8-9f76-485e462a2bdc)
 
-# Cracking the http password
+## Deliverable 5. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
+
+![image](https://github.com/user-attachments/assets/e328ca55-d8dc-46a9-b341-344aaad7bf13)
+
+![image](https://github.com/user-attachments/assets/19c38fc2-933c-4d2b-b8a3-2d6bc642f48b)
+
+![image](https://github.com/user-attachments/assets/c533a4e6-0e82-4db8-ae8e-a98f40ea5324)
+
+Sure! Here's a simpler version:
+
+## Deliverable 8: I had a hard time with Deliverable 5. My wordlists kept giving really big results, and I didn’t know how to make them smaller at first, but I eventually figured it out. SSH also wouldn’t work on my system, and I’m not sure what the issue is.
+
+
+
+
+
+
+
+
+
+
 
 
 

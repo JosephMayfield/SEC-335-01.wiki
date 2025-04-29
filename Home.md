@@ -29,3 +29,6 @@
 
 [Lab 7.1 - Exploiting Pippin](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-7.1-%E2%80%90-Exploiting-Pippin)
 
+##Week 8
+
+

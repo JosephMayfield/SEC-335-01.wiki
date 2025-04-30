@@ -31,6 +31,6 @@
 
 ## Week 8
 
-[Class Activity 8.1 - Weevely](https://github.com/JosephMayfield/SEC-335-01/wiki/Lab-8.1-Weevley)
+[Class Activity 8.1 - Weevely](https://github.com/JosephMayfield/SEC-335-01/wiki/Class-Activity-8.1-Weevley)
 
 

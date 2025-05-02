@@ -18,6 +18,9 @@
 
 [Assignment 3.2 - DNS uses TCP and UDP](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-3.2-%E2%80%90-DNS-uses-TCP-and-UDP)
 
+## Week 4
+
+[Activity 4.1 - Exploiting Cupcake](https://github.com/JosephMayfield/SEC-335-01/wiki/Activity-4.1:-Exploiting-Cupcake)
 
 ## Week 5
 

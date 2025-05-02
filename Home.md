@@ -10,6 +10,8 @@
 
 [Activity 2.1 - Host Discovery](https://github.com/JosephMayfield/SEC-335-01/wiki/Activity-2.1-%E2%80%90-Host-Discovery)
 
+[Assignment 2.2 - Port Scanning 2](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-2.2-%E2%80%90-Port-Scanning-2)
+
 ## Week 3
 
 [Assignment 3.1 Powershell and DNS](https://github.com/JosephMayfield/SEC-335-01/wiki/Assignment-3.1-Powershell-and-DNS)
